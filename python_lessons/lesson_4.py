@@ -1,4 +1,4 @@
-#exercise on loop
+# Exercise on loop
 numbers = [0, 1, 2, 3, 4]
 total = sum(numbers)
 print(total)
