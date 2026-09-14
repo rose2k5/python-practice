@@ -1,0 +1,6 @@
+This are some of the service that we render.
+- web design and development
+- software development
+- AI Integration and automation
+- dataset and AI models training 
+- maintainace of all kinds of software and AI products.
