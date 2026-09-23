@@ -30,7 +30,7 @@ while True:
                 
         except ValueError:
             # This catches letters or symbols that aren't the word 'quit'
-            print("Invalid input! Please enter a valid number or type 'quit' ")
+            print("Invalid input! Please enter a number or type 'quit' ")
 
     print("-" * 52)
 
