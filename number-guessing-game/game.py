@@ -39,7 +39,7 @@ while True:
         play_again = input("Do you want to play another game? (yes/no): ").lower()
         
         if play_again == "yes":
-            continue # Breaks the CHOICE loop, sending Python back to the top of the OUTER loop
+            break # Breaks the CHOICE loop, sending Python back to the top of the OUTER loop
         elif play_again == "no":
             print("Thanks for playing! Goodbye")
             exit() # Closes the entire game program completely
