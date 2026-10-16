@@ -14,5 +14,17 @@ def add_item():
     quantity = int(input("Enter the quantity: "))
     new_item = {"item":item,"price": price, "quantity":quantity}
     inventory.append(new_item)
-add_item()
-view_inventory()
+while True:
+    print("1. View inventory")
+    print("2. Add item")
+    print("3. quit")
+    choice = input("Select one option: ")
+    if choice == "1":
+        view_inventory()
+    elif choice == "2":
+        add_item()
+    elif choice == "3":
+        break
+    else:
+        print("Invalid option")
+    
