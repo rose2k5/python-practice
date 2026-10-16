@@ -57,5 +57,5 @@ The three terms to remember:
 
 Person       → class/type
 person       → variable referring to a Person object
-one_person   → parameter referri
+one_person   → parameter referring to the variable that holds person.
 """

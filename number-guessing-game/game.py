@@ -25,15 +25,17 @@ while True:
             user_guess = int(number)
             if user_guess > secret_number: 
                 print("Number is too high")
+                print(f"Attempts remaining: {MAX_ATTEMPTS - guess_count}") 
             elif user_guess < secret_number:
                 print("Number is too low")
+                print(f"Attempts remaining: {MAX_ATTEMPTS - guess_count}")  
             else: 
                 print(f"Correct! It took you {guess_count} guesses.")
                 break # Breaks the INNER guess loop because they won
             if guess_count == MAX_ATTEMPTS:
                 print(f"Out of attempts! The number was {secret_number}.")
                 break
-                
+             
         except ValueError:
             # This catches letters or symbols that aren't the word 'quit'
             print("Invalid input! Please enter a number or type 'quit' ")
