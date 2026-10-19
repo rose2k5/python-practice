@@ -5,7 +5,7 @@ inventory = [
 ]
 def view_inventory():
     for item in inventory:
-        print(f"{item['item']}, {item['price']:.2f}, {item['quantity']}")
+        print(f"{item['item']}, {item['price']:.2f},                                                                                                                                                                                                                                                                                                                {item['quantity']}")
 
 
 def add_item():
@@ -24,15 +24,25 @@ def search_item():
             print(f"{item['item']}, {item['price']:.2f}, {item['quantity']}")
             return
     print("Item not found! add new item.")
-
+                                                                                                                                                                                                                         
 def update_item():
     wanted = input("Enter the item you want to update: ")
     for item in inventory:
         if item["item"].lower() == wanted.lower():
-            quantity = int(input("Enter the new quantity: "))
-            item["quantity"] = quantity
+            print("1. price")
+            print("2. quantity")
+            field = input("Select 1 or 2: ")
+            if field == "1":
+                new_price = float(input("Enter the new price: "))
+                item["price"] = new_price
+            elif field == "2":
+                quantity = int(input("Enter the new quantity: "))
+                item["quantity"] = quantity
+            else:
+                print("Invalid choice")
             return
-    print("Not found! Add new item.")
+    print("not found! add item")
+          
 while True:
     print("=======================================================================")
     print("A SIMPLE INVENTORY TRACKER SYSTEM")
