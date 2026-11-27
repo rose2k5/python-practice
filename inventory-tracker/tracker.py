@@ -51,9 +51,14 @@ def sell_item():
                 print("Not enough stock")
                 return
             item["quantity"] -= amount
+            sale_card = {"item":item["item"],
+                         "amount":amount,
+                         "total":item["price"] * amount,
+            }
+            sales.append(sale_card)
             print("Sold!")
             return
-    print("Item not found")
+        print("Item not found")
 while True:
     print("=======================================================================")
     print("A SIMPLE INVENTORY TRACKER SYSTEM")
