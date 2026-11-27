@@ -46,7 +46,7 @@ def sell_item():
     wanted = input("Enter the item you want to sell: ")
     for item in inventory:
         if item["item"].lower() == wanted.lower():
-            amount = int(input("Enter the quantity: "))
+            amount = int(input("How many do you want to sell: "))
             if amount > item["quantity"]:
                 print("Not enough stock")
                 return
@@ -58,7 +58,7 @@ def sell_item():
             sales.append(sale_card)
             print("Sold!")
             return
-        print("Item not found")
+    print("Item not found")
 while True:
     print("=======================================================================")
     print("A SIMPLE INVENTORY TRACKER SYSTEM")
