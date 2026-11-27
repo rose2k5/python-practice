@@ -7,7 +7,7 @@ sales = []
 def view_inventory():
     for item in inventory:
         print(f"{item['item']}, {item['price']:.2f}, {item['quantity']}")
-
+        
 def add_item():
     item = input("Add an item name: ")
     price = float(input("Add a price: "))
@@ -59,6 +59,10 @@ def sell_item():
             print("Sold!")
             return
     print("Item not found")
+def view_sales():
+    for sale in sales:
+        print(f"{sale['item']}, {sale['amount']}, {sale['total']:.2f}")
+        
 while True:
     print("=======================================================================")
     print("A SIMPLE INVENTORY TRACKER SYSTEM")
@@ -68,7 +72,8 @@ while True:
     print("3. Search Item")
     print("4. Update Item")
     print("5. Sell Item")
-    print("6. Quit")
+    print("6. View Sales")
+    print("7. Quit")
 
     choice = input("Select one option: ")
     if choice == "1":
@@ -82,6 +87,8 @@ while True:
     elif choice == "5":
         sell_item()
     elif choice =="6":
+        view_sales()
+    elif choice =="7":
         break
     else:
         print("Invalid option")
