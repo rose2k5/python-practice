@@ -3,6 +3,7 @@ inventory = [
     {"item":"Ruler", "price": 2.5, "quantity":35},
     {"item":"Pen", "price":50, "quantity": 40},
 ]
+sales = []
 def view_inventory():
     for item in inventory:
         print(f"{item['item']}, {item['price']:.2f}, {item['quantity']}")
@@ -41,7 +42,18 @@ def update_item():
                 print("Invalid choice")
             return
     print("not found! add item")
-
+def sell_item():
+    wanted = input("Enter the item you want to sell: ")
+    for item in inventory:
+        if item["item"].lower() == wanted.lower():
+            amount = int(input("Enter the quantity: "))
+            if amount > item["quantity"]:
+                print("Not enough stock")
+                return
+            item["quantity"] -= amount
+            print("Sold!")
+            return
+    print("Item not found")
 while True:
     print("=======================================================================")
     print("A SIMPLE INVENTORY TRACKER SYSTEM")
@@ -50,7 +62,8 @@ while True:
     print("2. Add item")
     print("3. Search Item")
     print("4. Update Item")
-    print("5. Quit")
+    print("5. Sell Item")
+    print("6. Quit")
 
     choice = input("Select one option: ")
     if choice == "1":
@@ -62,6 +75,8 @@ while True:
     elif choice == "4":
         update_item()
     elif choice == "5":
+        sell_item()
+    elif choice =="6":
         break
     else:
         print("Invalid option")
