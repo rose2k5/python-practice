@@ -60,9 +60,16 @@ def sell_item():
             return
     print("Item not found")
 def view_sales():
+    if not sales:
+        print("No sales yet")
+        return
+
+    revenue = 0
     for sale in sales:
         print(f"{sale['item']}, {sale['amount']}, {sale['total']:.2f}")
-        
+        revenue += sale["total"]
+
+    print(f"Total revenue: {revenue:.2f}")
 while True:
     print("=======================================================================")
     print("A SIMPLE INVENTORY TRACKER SYSTEM")
