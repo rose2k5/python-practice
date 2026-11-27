@@ -59,6 +59,7 @@ def sell_item():
             print("Sold!")
             return
     print("Item not found")
+# Add sales report with total revenue
 def view_sales():
     if not sales:
         print("No sales yet")
